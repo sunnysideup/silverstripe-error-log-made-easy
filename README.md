@@ -8,13 +8,25 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/error-log-made-easy/d/monthly)](https://packagist.org/packages/sunnysideup/error-log-made-easy)
 
 
-## Documentation
+## TL;DR
+
+### install as per usual - and then ....
+
+Please set the following variables in you .env file and you are done!
+
+```env
+# from email for error logging
+SS_ERROR_LOG_MADE_EASY_FROM_EMAIL="x@y.z"
+
+# to email for error logging
+SS_ERROR_LOG_MADE_EASY_TO_EMAIL="a@b.c"
+```
 
 
-
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/error-log-made-easy/classes.xhtml)
+### alternatively, you can also set the following in your .env file:
+```env
+SS_ERROR_LOG="error.log"
+```
 
 
 ## Requirements
